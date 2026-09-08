@@ -6,8 +6,6 @@ hf_token
 .anthropic_key
 .gemini_key
 .kimi_key
-.env
-.env.*
 !.env.example
 **/secrets/**
 kaggle.json
@@ -33,7 +31,6 @@ __pycache__/
 # OS / editors
 .DS_Store
 .idea/
-.vscode/
 *.swp
 
 # Training artifacts (large / local only)
@@ -116,3 +113,4 @@ scripts/validate_clean.py
 scripts/privacy/
 requirements-infer.txt
 packages/**/*.tgz
+config.bat

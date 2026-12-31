@@ -114,3 +114,4 @@ scripts/privacy/
 requirements-infer.txt
 packages/**/*.tgz
 config.bat
+.env*
